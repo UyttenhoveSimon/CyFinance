@@ -49,7 +49,8 @@
         "src": "docs",
         "files": [
           "logo.svg",
-          "llms.txt"
+          "llms.txt",
+          "preview.png"
         ]
       }
     ],
@@ -60,6 +61,7 @@
       "_enableSearch": true,
       "_disableContribution": true,
       "_appLogoPath": "logo.svg",
+      "_siteUrl": "https://uyttenhovesimon.github.io/CyFinance/",
       "description": "CyFinance is an unofficial, strongly typed Yahoo Finance API client for C# and .NET 10: stock quotes, historical prices, financial statements, options chains, screeners, ETFs, forex and crypto, modelled on Python's yfinance."
     },
     "dest": "artifacts/docs",
