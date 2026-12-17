@@ -47,12 +47,14 @@ jobs:
         with:
           name: nuget-packages
           path: artifacts/nuget/*.nupkg
+          retention-days: 3
 
       - name: Upload Docs artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: docs-site
           path: artifacts/docs
+          retention-days: 3
 
   publish:
     # Releases are deliberate: a package goes to nuget.org only when a v*.*.* tag is
